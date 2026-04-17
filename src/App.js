@@ -4,7 +4,7 @@ import './App.css';
 function App() {
   return (
     <div className="App">
-      {Thiago}-{46136}
+      {'thiago'}-{46136}
     </div>
   );
 }
